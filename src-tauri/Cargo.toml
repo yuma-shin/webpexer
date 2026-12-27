@@ -38,7 +38,7 @@ tokio-util = "0.7.20"
 windows-sys = { version = "0.101.0", features = ["Win32_Storage_FileSystem"] }
 
 [target.'cfg(unix)'.dependencies]
-libc = "0.2.191"
+libc = "0.2.192"
 
 [dev-dependencies]
 proptest = "1.12.0"
